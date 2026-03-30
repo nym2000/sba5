@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal Blog Platform</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <h1>My Personal Blog</h1>
+
+    <section id="form-section">
+        <h2 id="form-heading">Create New Post</h2>
+
+        <div>
+            <label for="post-title">Title:</label><br />
+            <input type="text" id="post-title" />
+            <span class="error-msg" id="title-error"></span>
+        </div>
+
+        <br />
+
+        <div>
+            <label for="post-content">Content:</label><br />
+            <textarea id="post-content" rows="5" cols="40"></textarea>
+            <span class="error-msg" id="content-error"></span>
+        </div>
+
+        <br />
+
+        <button id="submit-btn" onclick="handleFormSubmit()">Add Post</button>
+
+        <button id="cancel-btn" onclick="cancelEdit()" style="display: none;">Cancel</button>
+    </section>
+
+    <section id="posts-section">
+        <h2>All Posts</h2>
+        <div id="posts-container"></div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

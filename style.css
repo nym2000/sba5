@@ -1,0 +1,118 @@
+body {
+  font-family: Arial, sans-serif;
+  max-width: 700px;
+  margin: 30px auto;
+  padding: 0 20px;
+  background-color: #f0f4f8;
+  color: #333;
+}
+
+h1 {
+  text-align: center;
+  color: #2c5f8a;
+}
+
+h2 {
+  color: #2c5f8a;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #ccc;
+  margin: 24px 0;
+}
+
+#form-section {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 6px;
+  border: 1px solid #d0dce8;
+}
+
+#form-section label {
+  font-weight: bold;
+}
+
+#form-section input,
+#form-section textarea {
+  width: 100%;
+  padding: 6px;
+  box-sizing: border-box;
+  border: 1px solid #aac;
+  border-radius: 4px;
+  margin-top: 4px;
+}
+
+#submit-btn {
+  margin-top: 10px;
+  margin-right: 8px;
+  padding: 7px 16px;
+  cursor: pointer;
+  background-color: #2c5f8a;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+}
+
+#cancel-btn {
+  margin-top: 10px;
+  padding: 7px 16px;
+  cursor: pointer;
+  background-color: #888;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+}
+
+.error-msg {
+  color: #cc0000;
+  font-size: 0.85em;
+}
+
+#posts-section {
+  text-align: center;
+}
+
+#posts-container {
+  text-align: left;
+}
+
+.post-card {
+  background-color: #ffffff;
+  border: 1px solid #d0dce8;
+  border-radius: 6px;
+  padding: 14px;
+  margin-bottom: 14px;
+}
+
+.post-card h3 {
+  margin: 0 0 6px 0;
+  color: #2c5f8a;
+}
+
+.post-card p {
+  margin: 0 0 10px 0;
+}
+
+.post-card small {
+  color: #888;
+}
+
+.post-card .edit-btn {
+  margin-right: 8px;
+  padding: 4px 12px;
+  cursor: pointer;
+  background-color: #4a8a5f;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+}
+
+.post-card .delete-btn {
+  padding: 4px 12px;
+  cursor: pointer;
+  background-color: #a04040;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+}
